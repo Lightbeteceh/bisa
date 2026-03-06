@@ -34,3 +34,8 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# TikTok Autoposter - runtime data
+/data/db.json
+/public/uploads/*
+!/public/uploads/.gitkeep
